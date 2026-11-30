@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(VitalTune VERSION 0.3.0 LANGUAGES CXX)
+project(VitalTune VERSION 1.0.0 LANGUAGES C CXX)
 
 # JUCE is fetched as a git submodule (see README).
 add_subdirectory(JUCE)
